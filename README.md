@@ -236,7 +236,7 @@ Key backend configurations are set in [`backend/src/main/resources/application.p
 | `cors.ip` | `${CORS_IP:localhost}` | Allowed CORS host address |
 | `cors.allowed-origin` | `http://${cors.ip}:5500,http://localhost:5500` | Allowed origins for cross-origin requests |
 
----
+----
 
 ## 🔮 Future Improvements
 
